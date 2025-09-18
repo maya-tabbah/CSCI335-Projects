@@ -1,0 +1,5 @@
+# ninja log v6
+1	387	1751560485796914824	CMakeFiles/project1.dir/main.cpp.o.ddi	2666d2ebee132cf8
+388	400	1751560486192970881	CMakeFiles/project1.dir/CXX.dd	5474c8435227588c
+388	400	1751560486192970881	/Users/mayatabbah/CLionProjects/project1/cmake-build-debug/CMakeFiles/project1.dir/CXXModules.json	5474c8435227588c
+388	400	1751560486192970881	CMakeFiles/project1.dir/main.cpp.o.modmap	5474c8435227588c
